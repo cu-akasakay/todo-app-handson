@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO App Handson</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="todo-app">
+      <section class="todo-card" aria-labelledby="todo-title">
+        <header class="todo-card__header">
+          <p class="todo-card__eyebrow">HTML / CSS Hands-on</p>
+          <h1 id="todo-title" class="todo-card__title">TODO アプリ</h1>
+          <p class="todo-card__description">
+            JavaScriptを使わず、見た目だけを作成したTODOアプリのサンプルです。
+          </p>
+        </header>
+
+        <section class="task-entry" aria-labelledby="task-entry-title">
+          <div class="section-heading">
+            <h2 id="task-entry-title" class="section-heading__title">タスクを追加</h2>
+            <p class="section-heading__note">入力欄と追加ボタンの見た目を確認できます。</p>
+          </div>
+
+          <form class="task-form" action="#" method="get">
+            <div class="task-form__field">
+              <label class="task-form__label" for="task-input">タスク内容</label>
+              <input
+                class="task-form__input"
+                id="task-input"
+                name="task"
+                type="text"
+                placeholder="例: README を書く"
+              >
+            </div>
+            <button class="button button--primary" type="button">追加</button>
+          </form>
+        </section>
+
+        <section class="task-board" aria-labelledby="task-board-title">
+          <div class="section-heading section-heading--spaced">
+            <div>
+              <h2 id="task-board-title" class="section-heading__title">タスク一覧</h2>
+              <p class="section-heading__note">完了済みタスクはグレー表示と取り消し線で表現しています。</p>
+            </div>
+            <span class="task-board__count">3件</span>
+          </div>
+
+          <ul class="task-list">
+            <li class="task-item">
+              <div class="task-item__content">
+                <p class="task-item__status">進行中</p>
+                <h3 class="task-item__title">GitHub Copilot CLI の動作を確認する</h3>
+                <p class="task-item__text">Agent を使って HTML と CSS の構成を考える。</p>
+              </div>
+              <div class="task-item__actions">
+                <button class="button button--secondary" type="button">編集</button>
+                <button class="button button--danger" type="button">削除</button>
+              </div>
+            </li>
+
+            <li class="task-item is-completed">
+              <div class="task-item__content">
+                <p class="task-item__status">完了</p>
+                <h3 class="task-item__title">README に技術スタックを追記する</h3>
+                <p class="task-item__text">HTML / CSS / JavaScript / LocalStorage を明記する。</p>
+              </div>
+              <div class="task-item__actions">
+                <button class="button button--secondary" type="button">編集</button>
+                <button class="button button--danger" type="button">削除</button>
+              </div>
+            </li>
+
+            <li class="task-item">
+              <div class="task-item__content">
+                <p class="task-item__status">未着手</p>
+                <h3 class="task-item__title">レイアウトの余白を整える</h3>
+                <p class="task-item__text">カード型の見た目で一覧を見やすくする。</p>
+              </div>
+              <div class="task-item__actions">
+                <button class="button button--secondary" type="button">編集</button>
+                <button class="button button--danger" type="button">削除</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
